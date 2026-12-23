@@ -72,9 +72,9 @@ Folders must run in order:
 ## How to Run
 
 1. Open **Postman**.
-2. Import `Restful-Booker API Testing.postman_collection.json` and `Restful-Booker Env.postman_environment.json`.
+2. Import [Restful-Booker API Testing.postman_collection.json](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/postman/Restful-Booker%20API%20Testing.postman_collection.json) and [Restful-Booker Env.postman_environment.json](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/postman/Restful-Booker%20Env.postman_environment.json).
 3. Select **Restful-Booker Env**.
-4. Confirm `baseUrl` is `https://restful-booker.herokuapp.com`.
+4. Confirm `baseUrl` is https://restful-booker.herokuapp.com.
 5. Open **Collection Runner** for **Restful-Booker API Testing**.
 6. Keep folder order as **Positive Tests → Negative Tests → Cleanup** and run.
 
@@ -85,7 +85,42 @@ Folders must run in order:
 
 ## Test Results & Screenshots
 
+### Run results
+![Run Results](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/RunResults.png?raw=true)
+*Postman Collection Runner execution summary confirming all automated assertions passed successfully.*
 
+### <summary><b>Click to expand screenshots</b> (Collection Structure, Create Booking, Automated Tests, Negative Tests)</summary>
+<details>
+<summary>Collection Structure (Organized Postman collection structure covering Positive Tests, Negative Tests, and Cleanup folders)
+</summary>
+
+![Collection Structure](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/CollectionStructure.png?raw=true)
+
+</details>
+
+<details>
+<summary>Create Booking (Sample POST /booking request)
+</summary>
+
+![Create Booking](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/CreateBooking.png?raw=true)
+
+</details>
+
+<details>
+<summary>Automated Tests (Example of Postman Post-response test scripts)
+</summary>
+
+![Automated Tests](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/AutomatedTests.png?raw=true)
+
+</details>
+
+<details>
+<summary>Negative Test (Example of a negative API test confirming the expected error status code)
+</summary>
+
+![Negative Test](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/NegativeTest.png?raw=true)
+
+</details>
 
 ## Test Execution Summary
 
@@ -98,9 +133,9 @@ Folders must run in order:
 
 | File | Description |
 | :--- | :--- |
-| `Restful-Booker API Testing.postman_collection.json` | Exported Postman collection with requests and scripts |
-| `Restful-Booker Env.postman_environment.json` | Environment variables configuration |
-| `README.md` | Project documentation |
+| [Restful-Booker API Testing.postman_collection.json](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/postman/Restful-Booker%20API%20Testing.postman_collection.json) | Exported Postman collection with requests and scripts |
+| [Restful-Booker Env.postman_environment.json](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/postman/Restful-Booker%20Env.postman_environment.json) | Environment variables configuration |
+| [README.md (this file)](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/README.md) | Project documentation |
 
 ---
 
