@@ -94,6 +94,7 @@ Folders must run in order:
 
 ### Collection Structure
 ![Collection Structure](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/CollectionStructure.png?raw=true)
+
 *Organized Postman collection structure covering Positive Tests, Negative Tests, and Cleanup folders.*
 
 ### Create Booking
