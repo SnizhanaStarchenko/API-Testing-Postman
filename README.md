@@ -10,7 +10,7 @@ Dynamic environment variables (`token`, `bookingId`, and `expectedBooking`) carr
 
 ## API Under Test
 
- **Target API:** Restful Booker - https://restful-booker.herokuapp.com
+**Target API:** Restful Booker - https://restful-booker.herokuapp.com
 
 ### Endpoints Covered
 
@@ -27,7 +27,7 @@ Dynamic environment variables (`token`, `bookingId`, and `expectedBooking`) carr
 ## Tools & Technologies
 
 * **Postman** - API requests, Collection Runner, environment variables, and test automation
-* **JavaScript** — writing test scripts and assertions
+* **JavaScript** - writing test scripts and assertions
 * **Git & GitHub** - version control and documentation
 
 ## Test Scope & Coverage
@@ -89,45 +89,33 @@ Folders must run in order:
 ![Run Results](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/RunResults.png?raw=true)
 *Postman Collection Runner execution summary confirming all automated assertions passed successfully.*
 
-### <summary><b>Click to expand screenshots</b> (Collection Structure, Create Booking, Automated Tests, Negative Tests)</summary>
 <details>
-<summary>Collection Structure (Organized Postman collection structure covering Positive Tests, Negative Tests, and Cleanup folders)
-</summary>
+<summary><b>Click to expand additional screenshots</b> (Collection Structure, Create Booking, Automated Tests, Negative Test)</summary>
 
+### Collection Structure
 ![Collection Structure](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/CollectionStructure.png?raw=true)
+*Organized Postman collection structure covering Positive Tests, Negative Tests, and Cleanup folders.*
 
-</details>
-
-<details>
-<summary>Create Booking (Sample POST /booking request)
-</summary>
-
+### Create Booking
 ![Create Booking](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/CreateBooking.png?raw=true)
+*Sample `POST /booking` request with dynamic test data generation in the Pre-request script and response validation.*
 
-</details>
-
-<details>
-<summary>Automated Tests (Example of Postman Post-response test scripts)
-</summary>
-
+### Automated Tests
 ![Automated Tests](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/AutomatedTests.png?raw=true)
+*Example of Postman Post-response test scripts verifying status codes, response schema, headers, and data accuracy.*
 
-</details>
-
-<details>
-<summary>Negative Test (Example of a negative API test confirming the expected error status code)
-</summary>
-
+### Negative Test
 ![Negative Test](https://github.com/SnizhanaStarchenko/API-Testing-Postman/blob/main/screenshots/NegativeTest.png?raw=true)
+*Example of a negative test scenario validating API error handling and expected response.*
 
 </details>
 
 ## Test Execution Summary
 
-- Total requests: 14
-- Total assertions: 23
-- Passed: 23
-- Failed: 0
+* Total requests: 14
+* Total assertions: 23
+* Passed: 23
+* Failed: 0
 
 ## Project Files
 
